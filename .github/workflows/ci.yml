@@ -2,7 +2,7 @@ name: ci
 on:
   pull_request:
   push:
-    branches: master
+    branches: main
 
 env:
   NODE_VERSION: 24.x
