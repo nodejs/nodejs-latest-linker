@@ -4,7 +4,7 @@
   "description": "An application to create latest-X symlinks at https://nodejs.org/download/release/ after each new release",
   "main": "latest-linker.js",
   "scripts": {
-    "lint": "standard",
+    "lint": "eslint",
     "test": "npm run lint && tap --allow-incomplete-coverage test.js"
   },
   "repository": {
@@ -21,7 +21,8 @@
   },
   "preferGlobal": true,
   "devDependencies": {
-    "standard": "^17.1.0",
+    "eslint": "^10.16.0",
+    "neostandard": "^0.14.2",
     "tap": "^18.4.0"
   }
 }
