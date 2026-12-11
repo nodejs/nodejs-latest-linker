@@ -22,6 +22,6 @@
   "preferGlobal": true,
   "devDependencies": {
     "standard": "^17.1.0",
-    "tap": "^18.4.0"
+    "tap": "^21.8.1"
   }
 }
